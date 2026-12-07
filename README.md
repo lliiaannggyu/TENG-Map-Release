@@ -9,7 +9,7 @@ Wear OS 手表上的离线地图与导航应用。**本仓库只发布安装包�
 ## 安装
 
 ```bash
-adb install -r TengMap-2.6.3.apk
+adb install -r TengMap-2.7.1.apk
 ```
 
 手表开了「通过 WLAN 调试」的话，`adb connect <手表IP>:5555` 之后同样可以装。
